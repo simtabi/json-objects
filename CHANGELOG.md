@@ -4,6 +4,15 @@ All notable changes to `json-objects` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](http://keepachangelog.com/) principles.
 
+## [Unreleased]
+
+### Fixed
+- `extra.branch-alias` now keys on `dev-main`. The default branch was renamed from
+  `master` to `main`, so the old key named a branch that no longer exists and the
+  alias was inert: a dev checkout of `main` could satisfy no numeric constraint.
+  This package carries no tag, so the alias is the only thing that gives it a version.
+
+
 ## v1.2.0 - 2021-01-14
 
 ### Added
